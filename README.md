@@ -8,9 +8,21 @@
 
 Use it to observe recurring hums, document changes over time, and compare recordings made at different locations under consistent conditions.
 
-**Version:** 1.81 (in-app: 1.8.1) · **Platform:** Android · **Website:** [www.5o5o.com](https://www.5o5o.com/)
+**Version:** 1.8.10 · BLG Champions · **Platform:** Android · **Website:** [www.5o5o.com](https://www.5o5o.com/)
 
 [Download](#download) · [Screenshots](#screenshots) · [Quick Start](#quick-start) · [Saved Files](#saved-files) · [License](#license)
+
+## 1.8.10 · BLG Champions
+
+Changes since 1.8.1 include the BLG default theme, Silver and Titanium themes, theme-matched settings, two-tone action icons, and Chinese/English switching. Graphite has been retired; its saved selection migrates to BLG. The default peak count is three.
+
+Low-frequency analysis now uses 75% overlapping windows. The waterfall advances with audio samples, retains native frequency bins for zooming, and aligns with the spectrum. Spread two fingers to zoom; double-tap to reset. The vertical axis shows time before the latest row: −8.6 s means approximately 8.6 seconds earlier. Color indicates dBFS. New installations default to a 25 ms interval; saved settings are retained.
+
+Continuous monitoring automatically tries supported H.264 encoder, size, bitrate, and frame-rate combinations, with software fallback. Device support varies.
+
+The APK includes R8 obfuscation, resource shrinking, business-string protection, and shell protection. Thirteen local tests passed, along with signature and alignment checks. This build has not yet completed physical-device regression.
+
+[Full 1.8.10 release notes](https://github.com/yuhuashiziji/5o5onoisemeter/releases/tag/v1.8.10)
 
 ## Features
 
@@ -21,32 +33,23 @@ Use it to observe recurring hums, document changes over time, and compare record
 - **PNG screenshots:** Save the current display for later review or comparison.
 - **WAV audio recording:** Keep an audio record alongside your observations.
 - **Video with overlays:** Choose sound level, low-frequency spectrum, and date and time overlays, then save a portrait MP4 at 720 × 1280 pixels.
-- **Visual themes:** Choose Professional Edition and Special Edition.
+- **Visual themes:** Choose BLG Champions, Silver, Titanium, and Professional.
 - **Local storage:** Captured screenshots, audio, and videos remain on your phone.
 
 ## Screenshots
 
-<table>
-  <tr>
-    <th>Real-time Spectrum and Frequency History</th>
-    <th>Video Recording with Overlays</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="images/noise-meter-spectrum.png" alt="5o5o Noise Meter showing an A-weighted estimate, dominant frequency, real-time spectrum, and spectrogram" width="300"></td>
-    <td align="center"><img src="images/noise-meter-video.png" alt="5o5o Noise Meter video recording screen with sound level, low-frequency spectrum, and timestamp overlays" width="300"></td>
-  </tr>
-</table>
+![1.8.10 · BLG Champions theme preview](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.10/BLG-1.8.10-.png)
 
-These are real screenshots from an earlier version. Readings, timestamps, and some styling are examples and do not represent all version 1.81 screens.
+Theme preview with illustrative data. The installed app determines the actual layout.
 
 ## Download
 
-**Downloading, personal use, and updates are free. The current release is 1.81, displayed as 1.8.1 in the app.**
+**Downloading, personal use, and updates are free. The current release is 1.8.10.**
 
-- **[Download the Android APK](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.1/5o5o_noise_meter-1.8.1.apk)**
-- [Release notes and all attachments](https://github.com/yuhuashiziji/5o5onoisemeter/releases/tag/v1.8.1) · [Latest release](https://github.com/yuhuashiziji/5o5onoisemeter/releases/latest)
-- [Detailed user guide (Chinese)](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.1/USER-GUIDE-1.81.md)
-- [SHA-256 checksums](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.1/SHA256SUMS-v1.8.1.txt)
+- **[Download the Android APK](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.10/5o5o_noise_meter-1.8.10.apk)**
+- [Release notes and all attachments](https://github.com/yuhuashiziji/5o5onoisemeter/releases/tag/v1.8.10) · [Latest release](https://github.com/yuhuashiziji/5o5onoisemeter/releases/latest)
+- [Earlier user guide (Chinese, 1.8.1)](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.1/USER-GUIDE-1.81.md)
+- [SHA-256 checksums](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.10/SHA256SUMS.txt)
 
 Only the APK is needed to install the app. GitHub's automatic “Source code” archives are repository snapshots, not installers or the latest private development source. Android 5.0 or later is required; video support depends on the device. Allow installation for your browser or file manager if prompted.
 
@@ -145,7 +148,7 @@ Phone microphones and audio processing vary between devices. The app is intended
 - A calibration made in one environment does not make the reading constant elsewhere.
 - For meaningful comparisons, keep the position, orientation, settings, and observation conditions consistent.
 - Frequency and dB(A) readings alone cannot determine a sound source's identity, direction, or distance.
-- Version 1.81 has undergone partial single-device smoke checks. Full regression, overnight use, system interruptions, and cross-device compatibility remain incompletely verified.
+- Version 1.8.10 passed 13 local tests. Physical-device regression, overnight use, system interruptions, and cross-device compatibility remain incompletely verified.
 
 ## Troubleshooting
 
