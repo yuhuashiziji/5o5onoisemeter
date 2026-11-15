@@ -8,9 +8,21 @@
 
 适合观察反复出现的嗡声、记录设备启停前后的变化，以及在尽量一致的条件下留存可供回看的现场资料。
 
-**版本：** 1.81（应用内 1.8.1） · **平台：** Android · **官网：** [www.5o5o.com](https://www.5o5o.com/)
+**版本：** 1.8.10 · BLG 冠军限定 · **平台：** Android · **官网：** [www.5o5o.com](https://www.5o5o.com/)
 
 [下载安装](#下载安装) · [界面预览](#界面预览) · [快速上手](#快速上手) · [文件保存位置](#文件保存位置) · [许可](#许可)
+
+## 1.8.10 · BLG 冠军限定
+
+相较 1.8.1，新增 BLG 默认主题、银白与钛灰主题，设置页面跟随主题配色，常用按钮采用双色图标，支持简体中文与 English 切换，默认显示三个峰值。石墨主题已删除，原石墨选择自动切换至 BLG。
+
+低频分析采用 75% 重叠窗口，瀑布图按音频样本推进，双指放大后使用保留的原始频点重绘历史，上方频谱同步对齐。双击恢复全频。纵轴显示相对时间，−8.6 s 表示距图中最新一行约 8.6 秒前；颜色表示 dBFS。首次安装默认变换间隔为 25 ms，覆盖安装沿用已保存设置。
+
+持续视频监测自动尝试设备支持的 H.264 编码器、尺寸、码率与帧率，启动失败时尝试其他组合及软件编码器。具体支持取决于设备。
+
+发布 APK 已启用 R8 混淆、资源压缩、业务字符串保护与加壳。本轮 13 项本地测试及签名、对齐检查通过，1.8.10 尚未完成实体手机回归。
+
+[查看完整更新说明](https://github.com/yuhuashiziji/5o5onoisemeter/releases/tag/v1.8.10)
 
 ## 主要功能
 
@@ -21,32 +33,23 @@
 - **PNG截图：** 保存当前界面，方便回看和对比。
 - **WAV录音：** 为观察过程留下声音记录。
 - **带叠加信息的录像：** 按需显示分贝、低频图谱和日期时间，导出720 × 1280竖屏MP4。
-- **多种配色主题：** 专业版与特别版。
+- **多种配色主题：** BLG 冠军限定、银白、钛灰、专业。
 - **本机保存：** 截图、录音和录像保存在手机中。
 
 ## 界面预览
 
-<table>
-  <tr>
-    <th>实时频谱与频率历史</th>
-    <th>带分贝、图谱和时间的录像</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="images/noise-meter-spectrum.png" alt="5o5o噪音计实时界面，显示A计权估算、主峰频率、频谱和瀑布图" width="300"></td>
-    <td align="center"><img src="images/noise-meter-video.png" alt="5o5o噪音计录像界面，显示录制状态、分贝、低频图谱和日期时间叠加" width="300"></td>
-  </tr>
-</table>
+![1.8.10 · BLG 冠军限定主题效果图](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.10/BLG-1.8.10-.png)
 
-以上为此前版本的真实界面示例，读数、时间和局部样式不代表当前测量结果或1.81全部界面。
+主题效果参考，包含示意数据，实际界面以安装版本为准。
 
 ## 下载安装
 
-**下载、使用与更新免费。最新发布版为 1.81，应用内显示 1.8.1。**
+**下载、使用与更新免费。最新发布版为 1.8.10 · BLG 冠军限定。**
 
-- **[直接下载安卓 APK](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.1/5o5o_noise_meter-1.8.1.apk)**
-- [1.81 更新说明与全部附件](https://github.com/yuhuashiziji/5o5onoisemeter/releases/tag/v1.8.1) · [最新版本](https://github.com/yuhuashiziji/5o5onoisemeter/releases/latest)
-- [详细使用说明书（中文）](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.1/USER-GUIDE-1.81.md)
-- [SHA-256 校验清单](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.1/SHA256SUMS-v1.8.1.txt)
+- **[直接下载安卓 APK](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.10/5o5o_noise_meter-1.8.10.apk)**
+- [1.8.10 更新说明与全部附件](https://github.com/yuhuashiziji/5o5onoisemeter/releases/tag/v1.8.10) · [最新版本](https://github.com/yuhuashiziji/5o5onoisemeter/releases/latest)
+- [旧版详细使用说明书（中文，1.8.1）](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.1/USER-GUIDE-1.81.md)
+- [SHA-256 校验清单](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.10/SHA256SUMS.txt)
 
 安装只需下载 APK；GitHub 自动提供的“Source code”压缩包不是安装包，也不代表本地最新私有源码。支持 Android 5.0 及以上；录像能力取决于设备。若系统提示，请允许当前浏览器或文件管理器安装应用。
 
@@ -143,7 +146,7 @@
 - 在某一环境校准过，不代表其他环境应显示相同读数。
 - 比较前后记录时，尽量统一位置、朝向、设置和观察条件。
 - 不能仅凭频率和dB(A)确定声源身份、方向或距离。
-- 1.81已完成部分单机短时检查；最新构建尚未覆盖全部回归、整夜监测及系统中断场景，其他设备可能存在兼容差异。
+- 1.8.10 已通过 13 项本地测试，尚未完成实体手机回归、整夜监测及系统中断验证，其他设备可能存在兼容差异。
 
 ## 常见问题
 
