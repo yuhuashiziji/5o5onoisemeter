@@ -4,6 +4,8 @@
 
 **See sound change. Keep a record of the scene.**
 
+[User manual (Free 1.8.17, Chinese PDF)](5o5o%E5%99%AA%E9%9F%B3%E8%AE%A1%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf)
+
 Free Edition · Android · 1.8.17
 
 [English](README.md) · [简体中文 / Full Chinese Guide](README.zh-CN.md)

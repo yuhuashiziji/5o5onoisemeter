@@ -8,6 +8,8 @@
 
 [简体中文](README.zh-CN.md) · [English](README.md)
 
+[免费版 1.8.17 用户使用说明书（PDF）](5o5o%E5%99%AA%E9%9F%B3%E8%AE%A1%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf)
+
 [下载 APK](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.17/5o5o-noisemeter-1.8.17.apk) · [官网](https://www.5o5o.com/) · [反馈问题](https://github.com/yuhuashiziji/5o5onoisemeter/issues)
 
 ![5o5o噪音计 1.8.17 产品效果图](images/5o5o-1.8.17-hero.png)
