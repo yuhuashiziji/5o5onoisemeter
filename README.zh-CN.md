@@ -62,13 +62,14 @@
 
 [更新说明 / Release notes](docs/CHANGELOG-1.8.25.md)
 
-## 英文界面实机截图（此前版本）
+## 1.8.25 实机界面截图
 
-以下为测试手机的实际界面截图。读数仅反映截图时的采集状态，不代表精度认证。
+以下为最新版本的中文实机界面。读数反映截图时的采集状态。
 
-| 频谱与瀑布图主页 | 高级设置 |
+| 频谱与瀑布图首页 | 普通视频录制 |
 | --- | --- |
-| <img src="images/english-spectrum.png" alt="英文频谱与瀑布图主页" width="340"> | <img src="images/english-settings.png" alt="英文高级设置页" width="340"> |
+| <img src="images/home-1.8.25.jpg" alt="1.8.25 首页" width="340"> | <img src="images/video-1.8.25.jpg" alt="1.8.25 视频界面" width="340"> |
+
 
 ## 你可以做什么
 

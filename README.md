@@ -34,13 +34,14 @@ Cumulative changes since the last GitHub release, through Free Edition.
 
 [更新说明 / Release notes](docs/CHANGELOG-1.8.25.md)
 
-## English interface screenshots (earlier release)
+## 1.8.25 app screenshots
 
-Actual screenshots from the Android test device. Readings show the conditions at capture and are not accuracy claims.
+Actual Chinese-language screens from the Android test device. Readings reflect capture conditions.
 
-| Spectrum and waterfall | Advanced settings |
+| Spectrum and waterfall | Standard video |
 | --- | --- |
-| <img src="images/english-spectrum.png" alt="English spectrum and waterfall screen" width="340"> | <img src="images/english-settings.png" alt="English advanced settings screen" width="340"> |
+| <img src="images/home-1.8.25.jpg" alt="1.8.25 home screen" width="340"> | <img src="images/video-1.8.25.jpg" alt="1.8.25 video screen" width="340"> |
+
 
 ## Features
 
