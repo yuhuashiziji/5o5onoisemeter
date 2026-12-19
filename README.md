@@ -10,7 +10,7 @@ Free Edition · Android · 1.8.25
 
 [Download APK](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.25/5o5o-noisemeter-1.8.25.apk) · [Website](https://www.5o5o.com/) · [Issues](https://github.com/yuhuashiziji/5o5onoisemeter/issues)
 
-![5o5o Noise Meter product illustration](images/5o5o-1.8.25-hero.png)
+![5o5o Noise Meter product illustration](images/5o5o-1.8.25-banner.jpg)
 
 *Composite of app screens with a simulated winter camera view.*
 

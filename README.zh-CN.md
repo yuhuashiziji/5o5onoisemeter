@@ -10,7 +10,7 @@
 
 [下载 APK](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.25/5o5o-noisemeter-1.8.25.apk) · [官网](https://www.5o5o.com/) · [反馈问题](https://github.com/yuhuashiziji/5o5onoisemeter/issues)
 
-![5o5o噪音计免费版 1.8.25](images/5o5o-1.8.25-hero.png)
+![5o5o噪音计免费版 1.8.25](images/5o5o-1.8.25-banner.jpg)
 
 *海报采用实机界面组合，雪夜木屋为模拟取景。*
 
