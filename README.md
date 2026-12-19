@@ -54,12 +54,15 @@ Actual Chinese-language screens from the Android test device. Readings reflect c
 | Screenshots, WAV and video | Retain a view, original audio or footage with optional overlays |
 | Continuous video | Preview, timer, battery/storage display, manual bookmarks and candidate event review |
 | External microphone files | Select a compatible input and bind its matching response file |
-| Fan sounds | Synthetic background sound; stops when leaving the page |
+| Fan sounds | Background fan sounds with screen-off playback and a configurable sleep timer |
 | Update channels | GitHub and the official website, with system-confirmed installation |
 
 The independent Discovery edition's analysis-package, start/stop long-recording and history-comparison workflows are not part of this free edition.
 
 ## Install and upgrade
+
+The PDF manual and the 1.8.17 ZIP in the repository are earlier-version materials. For current instructions use this page, and download 1.8.25 from [Releases](https://github.com/yuhuashiziji/5o5onoisemeter/releases/tag/v1.8.25).
+
 
 Android 5.0 or later is required. Camera, video encoding and USB input support depend on the device.
 
@@ -135,7 +138,7 @@ From 1.8.17 onward, launch checks can offer a newer version from GitHub or the o
 
 Captured audio, pictures and videos stay on the phone; the app does not proactively upload them. Update queries/downloads contact GitHub or the website, which may receive normal network request information. Sharing uses the other app you choose.
 
-Microphone permission supports analysis/recording; camera supports video; optional location access supports address lookup (manual entry does not require it); notifications show playback and monitoring status; storage permissions apply on relevant Android versions; network supports updates; installation-source authorization supports user-confirmed upgrades.
+Microphone permission supports analysis/recording; camera supports video; optional location access supports address lookup (manual entry does not require it); notifications show playback and monitoring status; storage permissions apply on relevant Android versions; network supports updates and optional address lookup; installation-source authorization supports user-confirmed upgrades.
 
 ## Validation and limits
 
