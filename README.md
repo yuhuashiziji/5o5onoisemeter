@@ -4,29 +4,37 @@
 
 **See sound change. Keep a record of the scene.**
 
-[User manual (Free 1.8.17, Chinese PDF)](5o5o%E5%99%AA%E9%9F%B3%E8%AE%A1%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf)
-
-Free Edition · Android · 1.8.17
+Free Edition · Android · 1.8.25
 
 [English](README.md) · [简体中文 / Full Chinese Guide](README.zh-CN.md)
 
-[Download APK](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.17/5o5o-noisemeter-1.8.17.apk) · [Website](https://www.5o5o.com/) · [Issues](https://github.com/yuhuashiziji/5o5onoisemeter/issues)
+[Download APK](https://github.com/yuhuashiziji/5o5onoisemeter/releases/download/v1.8.25/5o5o-noisemeter-1.8.25.apk) · [Website](https://www.5o5o.com/) · [Issues](https://github.com/yuhuashiziji/5o5onoisemeter/issues)
 
-![5o5o Noise Meter product illustration](images/5o5o-1.8.17-hero.png)
+![5o5o Noise Meter product illustration](images/5o5o-1.8.25-hero.png)
 
-*Illustrative interface; not a measurement result. Actual layout follows the installed app.*
+*Composite of app screens with a simulated winter camera view.*
 
 </div>
 
 An Android tool for observing frequency content, recurring hums and sound changes, with screenshots, original WAV recording and video documentation. Keep the input, placement and conditions consistent when comparing records. Frequency alone cannot identify a source, direction or distance.
 
-## What's new since 1.8.10
+The default spectrum refresh interval is 100 ms.
 
-Clearer weak-signal and thin-line spectrum rendering; more waterfall range choices; clearer frequency labels; external input selection and microphone file calibration; reorganized Basic/Advanced settings; fan background sounds; improved English layout; video and monitoring fixes; launch-time updates with a website fallback; and a fix for repeated install prompts after updating.
+## Changes from 1.8.17 to 1.8.25
 
-[Release notes](docs/CHANGELOG-1.8.17.md) · [Detailed Chinese user guide](README.zh-CN.md)
+Cumulative changes since the last GitHub release, through Free Edition.
 
-## English interface screenshots
+- **Continuous monitoring.** Review impacts, sustained sounds and low-frequency increases. Choose a sensitivity level, hide the preview while recording, and see battery, storage and recent markers. New sessions retain up to five minutes of waveform history when reopened.
+- **Event review.** Replay a marker, confirm or exclude an event, record your reasoning and look for similar clips within that session. Similarity does not establish a common source. Back up important files before deleting sessions.
+- **Standard video.** Choose 480p, 720p or 1080p where supported. View three frequency peaks, browse recordings and delete clips. Improved sharpness and orientation. Continuous monitoring keeps its separate low frame rate.
+- **Optional address.** Both modes support manual entry. Automatic address lookup may use online services. Check the address and recording before sharing.
+- **Built-in mic correction.** Set a device-specific adjustment under Audio. It defaults to 0 dB and applies to the dashboard and standard video. Statistics restart after adjustment. Startup readings no longer distort the minimum. Raw WAV data is unchanged.
+- **Holiday edition.** New default Redwood theme, seasonal startup and a dedicated page with five ambient scenes and optional music. The fan supports screen-off playback and a sleep timer.
+- **Upgrading.** Save recordings first. After release, users on 1.8.17 can check on launch if enabled or install the APK manually. Android requires installation confirmation.
+
+[更新说明 / Release notes](docs/CHANGELOG-1.8.25.md)
+
+## English interface screenshots (earlier release)
 
 Actual screenshots from the Android test device. Readings show the conditions at capture and are not accuracy claims.
 
@@ -84,7 +92,7 @@ Normal, Weak, Strong and Wide ranges change visibility. Weak mode does not impro
 
 Open **Settings → Basic → Choose recording input**, select the physical microphone, then open the file-calibration page. Confirm its serial number, import the matching file and confirm binding. Check that correction is enabled. Recheck after unplugging or changing inputs; bind again if the profile no longer matches.
 
-Dayton Audio iMM-6C was checked on one Android 12 phone. This is not a compatibility guarantee for all USB devices. A frequency-response file corrects relative response; it does not automatically establish absolute dB(A) accuracy. File correction does not require a sound calibrator at the scene. Do not assign an arbitrary room level as calibration. Original WAV samples are preserved; correction applies to analysis.
+An earlier release was tested with a Dayton Audio iMM-6C on one Android 12 phone. The 1.8.25 release checks focused on the built-in microphone. This is not a compatibility guarantee for all USB devices. A frequency-response file corrects relative response; it does not automatically establish absolute dB(A) accuracy. File correction does not require a sound calibrator at the scene. Do not assign an arbitrary room level as calibration. Original WAV samples are preserved; correction applies to analysis.
 
 ## Audio and video
 
@@ -107,7 +115,7 @@ Use the gallery or file manager to review and share. Search for `5o5o` if needed
 
 Basic settings contain language, input, calibration, sampling, refresh, display ranges, themes, screen-awake and update controls. Advanced settings expose analysis options, smoothing, peak reset and separate display/capture resets. Begin with defaults. Stop fan playback before measuring.
 
-Users of 1.8.10 must manually install 1.8.17 once. Thereafter, launch checks can offer a newer version from GitHub or the official website. Download inside the app, grant installation-source permission if requested and confirm in Android. Updates are not silent installations. Disable **Check updates on launch** to stop automatic checks/downloads. Network failure does not prevent basic recording; try again on a later launch. Installed or older cached packages are cleared.
+From 1.8.17 onward, launch checks can offer a newer version from GitHub or the official website. Download inside the app, grant installation-source permission if requested and confirm in Android. Updates are not silent installations. Disable **Check updates on launch** to stop automatic checks/downloads. Network failure does not prevent basic recording; try again on a later launch. Installed or older cached packages are cleared.
 
 ## Troubleshooting
 
@@ -126,11 +134,12 @@ Users of 1.8.10 must manually install 1.8.17 once. Thereafter, launch checks can
 
 Captured audio, pictures and videos stay on the phone; the app does not proactively upload them. Update queries/downloads contact GitHub or the website, which may receive normal network request information. Sharing uses the other app you choose.
 
-Microphone permission supports analysis/recording; camera supports video; storage permissions apply on relevant Android versions; network supports updates; installation-source authorization supports user-confirmed upgrades.
+Microphone permission supports analysis/recording; camera supports video; optional location access supports address lookup (manual entry does not require it); notifications show playback and monitoring status; storage permissions apply on relevant Android versions; network supports updates; installation-source authorization supports user-confirmed upgrades.
 
 ## Validation and limits
 
-The build passed 18 local tests plus signing/alignment checks. Physical checks on one Android 12 phone covered recording, video, monitoring, external input and profile binding. Website update detection/download and system-installer handoff were observed; the user completed installation. The stale-cache repeat prompt was fixed and checked across two launches. This is not exhaustive device, long-duration stress or metrological certification.
+The test phone used 4 KB memory pages. Compatibility with 16 KB page devices has not been verified.
+
 
 Phone audio paths vary. The app does not replace a calibrated professional sound level meter and cannot establish a source's identity or a legal noise violation from a graph alone.
 
